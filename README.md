@@ -72,7 +72,9 @@ El formato es el de `src/semilla/semilla.json`. Todas las secciones son opcional
 
 ## Texto bíblico completo
 
-Si existe `public/contenido/biblia.json`, la aplicación lo carga sola la primera vez. Ese archivo se genera a partir de tu PDF de la Reina-Valera 2009:
+La aplicación carga sola, la primera vez, la Reina-Valera 1909 de `public/biblia/rv1909.json` (dominio público, con códigos Strong). Ese archivo se genera con `convertir_rv1909.py` y después `anadir_strong.py`, ambos en `herramientas-datos/`.
+
+Para usar otra Biblia en tu equipo, ponla en `public/contenido/biblia.json`: tiene prioridad y no se sube a Git. Así se genera a partir de tu PDF de la Reina-Valera 2009:
 
 ```bash
 pip install pymupdf
@@ -94,8 +96,10 @@ Cada versículo guarda el nombre de su traducción. Importar otra sustituye el t
 
 ## Publicación en GitHub Pages
 
-`.github/workflows/pages.yml` prueba, compila y publica la aplicación con cada cambio en `main`. Actívalo una vez en **Settings → Pages → Source → GitHub Actions**. La página publicada no incluye la Biblia completa: impórtala una vez en cada dispositivo desde «Importar / Exportar JSON».
+`.github/workflows/pages.yml` prueba, compila y publica la aplicación con cada cambio en `main`. Actívalo una vez en **Settings → Pages → Source → GitHub Actions**. La página publicada incluye solo la Reina-Valera 1909. Para usar otra, impórtala una vez en cada dispositivo desde «Importar / Exportar JSON».
 
 ## Derechos de autor
+
+La Reina-Valera 1909 es de dominio público. Las palabras hebreas y griegas del diccionario (`diccionario_strong` en `rv1909.json`) proceden de Open Scriptures y se comparten bajo la misma licencia, [CC BY-SA](https://creativecommons.org/licenses/by-sa/3.0/).
 
 La Reina-Valera 2009 es © Intellectual Reserve, Inc. y la Reina-Valera 1960 es © Sociedades Bíblicas Unidas; ambas tienen todos los derechos reservados. `public/contenido/` está excluido de Git. Usa el texto solo de forma personal y no publiques la aplicación con él sin permiso.

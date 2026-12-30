@@ -231,22 +231,26 @@ export async function crearRespaldo(alcance: AlcanceRespaldo, bd: BibliaBD = bdP
 
 // ───────────── Primer arranque ─────────────
 
-const RUTA_BIBLIA = './contenido/biblia.json'
+/** En orden de preferencia: la Biblia propia, que no se sube a GitHub, y la de dominio público. */
+const RUTAS_BIBLIA = ['./contenido/biblia.json', './biblia/rv1909.json']
 /** Con menos registros que estos se entiende que el contenido completo aún no está cargado. */
 const MINIMO_COMPLETO = 1000
 
 /**
- * Si la aplicación se instaló con public/contenido/biblia.json, lo importa la primera vez.
- * Que el archivo no exista es normal: entonces la persona importa el texto desde la pantalla.
+ * Importa la primera vez la Biblia que acompaña a la aplicación. Si la persona ya importó otra, no la toca.
+ * Que no haya ningún archivo es normal: entonces se importa el texto desde la pantalla.
  */
 export async function cargarBibliaIncluida(bd: BibliaBD = bdPrincipal): Promise<void> {
   // También se revisa Strong, para completar las instalaciones que solo tenían el texto.
   const [versiculos, strong] = await Promise.all([bd.versiculos.count(), bd.diccionario_strong.count()])
   if (versiculos >= MINIMO_COMPLETO && strong >= MINIMO_COMPLETO) return
-  const respuesta = await fetch(RUTA_BIBLIA).catch(() => null)
-  // Algunos servidores responden con la página principal cuando falta un archivo.
-  if (!respuesta?.ok || !respuesta.headers.get('content-type')?.includes('json')) return
-  await importarArchivo(leerArchivo(await respuesta.text()), 'fusionar', bd)
+  for (const ruta of RUTAS_BIBLIA) {
+    const respuesta = await fetch(ruta).catch(() => null)
+    // Algunos servidores responden con la página principal cuando falta un archivo.
+    if (!respuesta?.ok || !respuesta.headers.get('content-type')?.includes('json')) continue
+    await importarArchivo(leerArchivo(await respuesta.text()), 'fusionar', bd)
+    return
+  }
 }
 
 /** Carga los 66 libros y el contenido inicial solo si la base de datos está vacía. */

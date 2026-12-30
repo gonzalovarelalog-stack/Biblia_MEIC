@@ -15,7 +15,7 @@ export default defineConfig(({ mode }) => ({
       registerType: 'autoUpdate',
       includeAssets: ['icono.svg'],
       // La Biblia queda en IndexedDB tras la primera carga: no hace falta guardarla dos veces.
-      workbox: { globIgnores: ['contenido/**'], globPatterns: ['**/*.{js,css,html,svg,png,json,woff2}'] },
+      workbox: { globIgnores: ['contenido/**', 'biblia/**'], globPatterns: ['**/*.{js,css,html,svg,png,json,woff2}'] },
       manifest: {
         name: 'Biblia Estudio Pro',
         short_name: 'Biblia Pro',
