@@ -92,6 +92,10 @@ La asignación es automática: unos pocos versículos quedan sin códigos y pued
 
 Cada versículo guarda el nombre de su traducción. Importar otra sustituye el texto, y conserva notas, subrayados y capas porque van unidos a la referencia.
 
+## Publicación en GitHub Pages
+
+`.github/workflows/pages.yml` prueba, compila y publica la aplicación con cada cambio en `main`. Actívalo una vez en **Settings → Pages → Source → GitHub Actions**. La página publicada no incluye la Biblia completa: impórtala una vez en cada dispositivo desde «Importar / Exportar JSON».
+
 ## Derechos de autor
 
 La Reina-Valera 2009 es © Intellectual Reserve, Inc. y la Reina-Valera 1960 es © Sociedades Bíblicas Unidas; ambas tienen todos los derechos reservados. `public/contenido/` está excluido de Git. Usa el texto solo de forma personal y no publiques la aplicación con él sin permiso.
