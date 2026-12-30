@@ -1,0 +1,181 @@
+{
+  "version_esquema": "1.0",
+  "idioma": "es",
+  "traduccion": "Reina-Valera 1960",
+  "libros": [
+    {
+      "id": "GEN",
+      "nombre": "Génesis",
+      "abreviatura": "Gn.",
+      "testamento": "Antiguo Testamento",
+      "total_capitulos": 50,
+      "introduccion_principiante": {
+        "autor": "Moisés (tradicionalmente)",
+        "fecha_aproximada": "1445 - 1405 a.C.",
+        "proposito": "Mostrar el origen del universo, la humanidad, el pecado y el plan de redención de Dios a través de una familia escogida.",
+        "bosquejo_general": [
+          "1. La Creación y la Caída (Capítulos 1–11)",
+          "2. Los Patriarcas: Abraham, Isaac, Jacob y José (Capítulos 12–50)"
+        ]
+      }
+    },
+    {
+      "id": "JHN",
+      "nombre": "Juan",
+      "abreviatura": "Jn.",
+      "testamento": "Nuevo Testamento",
+      "total_capitulos": 21,
+      "introduccion_principiante": {
+        "autor": "Juan el Apóstol",
+        "fecha_aproximada": "85 - 90 d.C.",
+        "proposito": "Demostrar que Jesús es el Cristo, el Hijo de Dios, para que creyendo tengamos vida en su nombre.",
+        "bosquejo_general": [
+          "1. Prólogo: El Verbo hecho carne (1:1–18)",
+          "2. El Libro de las Señales (1:19–12:50)",
+          "3. El Libro de la Gloria: Pasión y Resurrección (13:1–21:25)"
+        ]
+      }
+    }
+  ],
+  "secciones": [
+    { "id": "SEC-JHN-3-1", "inicio": "JHN-3-1", "fin": "JHN-3-21", "titulo": "Jesús y Nicodemo" }
+  ],
+  "versiculos": [
+    {
+      "id": "GEN-1-1",
+      "libro_id": "GEN",
+      "capitulo": 1,
+      "versiculo": 1,
+      "texto": "En el principio creó Dios los cielos y la tierra.",
+      "palabras_strong": [
+        { "palabra": "En el principio", "codigo": "H7225" },
+        { "palabra": "creó", "codigo": "H1254" },
+        { "palabra": "Dios", "codigo": "H430" },
+        { "palabra": "los cielos", "codigo": "H8064" },
+        { "palabra": "y la tierra", "codigo": "H776" }
+      ],
+      "capas_estudio": {
+        "principiante": "Este versículo establece que el universo no es eterno ni producto del azar; tuvo un comienzo y un Creador personal.",
+        "devocional": {
+          "nota": "Si Dios tuvo el poder de crear todo el universo de la nada, tiene el poder suficiente para sostener y ordenar cualquier área de tu vida hoy.",
+          "pregunta_reflexion": "¿En qué área de mi vida necesito recordar hoy que Dios es el Soberano Creador?"
+        },
+        "academico": {
+          "contexto_historico": "A diferencia de los mitos mesopotámicos (como el Enuma Elish) donde la creación surge de batallas entre dioses, Génesis presenta a un solo Dios creando con autoridad absoluta.",
+          "nota_patristica": "San Agustín destacó que Dios no creó el mundo 'en' el tiempo, sino que creó el tiempo mismo junto con el universo."
+        }
+      },
+      "enlaces_diccionarios": ["PER-DIOS", "TEO-CREACION"],
+      "cadenas_tematicas": ["TEMA-SOBERANIA-DIOS", "TEMA-CREACION"]
+    },
+    {
+      "id": "JHN-3-16",
+      "libro_id": "JHN",
+      "capitulo": 3,
+      "versiculo": 16,
+      "texto": "Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.",
+      "palabras_strong": [
+        { "palabra": "amó", "codigo": "G25" },
+        { "palabra": "Dios", "codigo": "G2316" },
+        { "palabra": "al mundo", "codigo": "G2889" },
+        { "palabra": "unigénito", "codigo": "G3439" },
+        { "palabra": "cree", "codigo": "G4100" },
+        { "palabra": "vida eterna", "codigo": "G166" }
+      ],
+      "capas_estudio": {
+        "principiante": "Resumen central del evangelio: la salvación es un regalo motivado por el amor de Dios y recibido mediante la fe en Jesús.",
+        "devocional": {
+          "nota": "El amor de Dios no es pasivo ni condicionado; se demuestra en la entrega de lo más valioso que poseía.",
+          "pregunta_reflexion": "¿Vivo hoy con la seguridad de quien ha recibido un regalo inmerecido?"
+        },
+        "academico": {
+          "contexto_historico": "Conversación nocturna entre Jesús y Nicodemo, un maestro de la ley miembro del Sanedrín en Jerusalén.",
+          "nota_patristica": "Juan Crisóstomo enfatizó la palabra 'todo aquel' para mostrar que la gracia se extiende más allá de Israel hacia todas las naciones."
+        }
+      },
+      "enlaces_diccionarios": ["PER-JESUS", "PER-NICODEMO", "LUG-JERUSALEN", "TEO-GRACIA"],
+      "cadenas_tematicas": ["TEMA-AMOR-DIOS", "TEMA-SALVACION"]
+    }
+  ],
+  "diccionario_strong": [
+    {
+      "codigo": "H1254",
+      "idioma_original": "Hebreo",
+      "palabra_original": "בָּרָא",
+      "transliteracion": "bará",
+      "definicion": "Crear, formar, hacer algo completamente nuevo. En el Antiguo Testamento se usa exclusivamente con Dios como sujeto, indicando creación de la nada (ex nihilo)."
+    },
+    {
+      "codigo": "G25",
+      "idioma_original": "Griego",
+      "palabra_original": "ἀγαπάω",
+      "transliteracion": "agapáo",
+      "definicion": "Amar de manera incondicional, sacrificial y deliberada; amor que busca el mayor bien del otro sin esperar nada a cambio."
+    }
+  ],
+  "diccionarios": {
+    "personajes": [
+      {
+        "id": "PER-NICODEMO",
+        "nombre": "Nicodemo",
+        "significado_nombre": "Victoria del pueblo",
+        "rol": "Fariseo y miembro del Sanedrín (concilio gobernante judío)",
+        "epoca": "Siglo I d.C.",
+        "biografia": "Maestro religioso respetado en Israel que buscó a Jesús de noche para dialogar sobre el Reino de Dios. Posteriormente defendió a Jesús ante los fariseos y ayudó a José de Arimatea a sepultarlo.",
+        "citas_clave": ["JHN-3-1", "JHN-7-50", "JHN-19-39"]
+      }
+    ],
+    "lugares": [
+      {
+        "id": "LUG-JERUSALEN",
+        "nombre": "Jerusalén",
+        "ubicacion_moderna": "Israel / Territorios Palestinos (Meseta de Judea)",
+        "importancia_historica": "Capital política y espiritual de Israel desde el reinado de David, sede del Templo y escenario central de la pasión, muerte y resurrección de Jesús.",
+        "citas_clave": ["2SA-5-6", "JHN-3-1", "ACT-1-8"]
+      }
+    ],
+    "teologico": [
+      {
+        "id": "TEO-GRACIA",
+        "termino": "Gracia",
+        "definicion": "Favor, bondad o misericordia inmerecida que Dios otorga al ser humano para su salvación y fortalecimiento espiritual, independientemente de sus méritos.",
+        "citas_clave": ["JHN-3-16", "EPH-2-8", "TIT-2-11"]
+      }
+    ],
+    "cultural": [
+      {
+        "id": "CUL-SANEDRIN",
+        "termino": "Sanedrín",
+        "categoria": "Institución y Gobierno",
+        "definicion": "Tribunal supremo y consejo religioso-político de los judíos en Jerusalén durante el período grecorromano, compuesto por 71 miembros (sumos sacerdotes, ancianos y escribas).",
+        "citas_clave": ["MAT-26-59", "JHN-3-1", "ACT-5-27"]
+      }
+    ]
+  },
+  "cadenas_tematicas": [
+    {
+      "id": "TEMA-SALVACION",
+      "titulo": "El Plan de Salvación por Fe",
+      "versiculos_ordenados": ["GEN-1-1", "ISA-53-5", "JHN-3-16", "ROM-10-9", "EPH-2-8"]
+    }
+  ],
+  "usuario_demo": {
+    "categorias_subrayado": [
+      { "id": "COL-PROMESA", "nombre": "Promesas de Dios", "color_hex": "#FDE047" },
+      { "id": "COL-SALVACION", "nombre": "Salvación y Fe", "color_hex": "#93C5FD" },
+      { "id": "COL-MANDAMIENTO", "nombre": "Mandamientos", "color_hex": "#86EFAC" }
+    ],
+    "subrayados": [
+      { "versiculo_id": "JHN-3-16", "categoria_id": "COL-SALVACION" }
+    ],
+    "notas": [
+      {
+        "id": "NOTA-001",
+        "versiculo_id": "JHN-3-16",
+        "titulo": "Bosquejo rápido: El amor de Dios en acción",
+        "contenido": "1. El origen del amor (Dios).\n2. El alcance del amor (el mundo).\n3. La prueba del amor (dio a su Hijo).\n4. El resultado (vida eterna).",
+        "fecha": "2026-12-30"
+      }
+    ]
+  }
+}

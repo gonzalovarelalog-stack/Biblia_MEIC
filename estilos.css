@@ -1,0 +1,101 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter';
+
+@theme {
+  --font-sans: 'Inter Variable', system-ui, sans-serif;
+  --color-papel: #fdfcf8;
+  --color-lateral: #f8f5ec;
+  --color-panel: #f3eee1;
+  --color-hoja: #ffffff;
+  --color-tinta: #1c2836;
+  --color-suave: #5d6470;
+  --color-linea: #e4ddcc;
+  --color-marino: #1f3f66;
+  --color-sobre-marino: #ffffff;
+  --color-activo: #e4e7ec;
+  --color-oro: #8a5f0c;
+  --color-oro-claro: #f1e4c8;
+  --color-seleccion: #fdf5d8;
+  --color-borde-seleccion: #dfba52;
+  --color-error: #a3341f;
+}
+
+[data-tema='sepia'] {
+  --color-papel: #f4ead5;
+  --color-lateral: #ecdfc5;
+  --color-panel: #e6d7b9;
+  --color-hoja: #faf3e3;
+  --color-tinta: #40301f;
+  --color-suave: #6b563e;
+  --color-linea: #d5c29d;
+  --color-marino: #5b3b1d;
+  --color-activo: #dcc9a3;
+  --color-oro: #7a4e08;
+  --color-oro-claro: #e2cb9b;
+  --color-seleccion: #fbeec4;
+  --color-borde-seleccion: #c79a3b;
+}
+
+[data-tema='oscuro'] {
+  color-scheme: dark;
+  --color-papel: #141a21;
+  --color-lateral: #1a222b;
+  --color-panel: #1e2731;
+  --color-hoja: #26313d;
+  --color-tinta: #e8e6df;
+  --color-suave: #a7b0ba;
+  --color-linea: #36424f;
+  --color-marino: #a9c8ee;
+  --color-sobre-marino: #14202c;
+  --color-activo: #33414f;
+  --color-oro: #e6bb63;
+  --color-oro-claro: #43391f;
+  --color-seleccion: #2a2a1f;
+  --color-borde-seleccion: #937a37;
+  --color-error: #f39a85;
+}
+
+body {
+  @apply bg-papel text-tinta antialiased;
+}
+
+button,
+summary,
+select {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-marino);
+  outline-offset: 2px;
+}
+
+dialog::backdrop {
+  background: rgb(10 16 22 / 0.5);
+}
+
+@layer components {
+  .boton {
+    @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-lg border border-linea bg-hoja px-3 text-sm font-medium hover:bg-activo;
+  }
+  .boton-principal {
+    @apply border-marino bg-marino text-sobre-marino hover:bg-marino/90;
+  }
+  .campo {
+    @apply w-full rounded-lg border border-linea bg-hoja px-3 py-2 text-sm;
+  }
+  .tarjeta {
+    @apply rounded-xl border border-linea bg-hoja p-4;
+  }
+  .enlace {
+    @apply min-h-8 text-left text-marino underline decoration-marino/40 underline-offset-4 hover:decoration-marino;
+  }
+  .rotulo {
+    @apply text-sm font-semibold;
+  }
+}

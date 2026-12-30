@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.local
+.DS_Store
+dist-vista-previa/
+public/contenido/
+__pycache__/
+reina-valera-2009.json
